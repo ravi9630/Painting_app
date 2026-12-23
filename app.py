@@ -51,9 +51,10 @@ st.title("Ravi Painting Bill & Hisab App")
 # 4. लाइव मौसम चेक करने का फीचर (API)
 if st.button("Satna ka Live Mausam Dekhein"):
     try:
-        url = "https://open-meteo.com"
-        data = requests.get(url).json()
-        temp = data["current"]["temperature_2m"]
+        base = "https://" + "https://open-meteo.com"
+        params = {"latitude": 24.60, "longitude": 80.83, "current_weather": "true"}
+        data = requests.get(base, params=params).json()
+        temp = data["current_weather"]["temperature"]
         st.info(f"Abhi Satna ka tapman {temp}°C hai!")
     except:
         st.error("Mausam ki jankari abhi nahi mil saki.")
