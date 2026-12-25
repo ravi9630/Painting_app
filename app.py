@@ -72,7 +72,7 @@ st.divider()
 # 6. नया बिल बनाना और सेव करना
 st.subheader("Naya Bill Banayein")
 naam = st.text_input("Grahak ka naam:")
-kaam = st.selectbox("Kaam ka prakar chunein:", ["Putty", "Primer", "Normal Paint", "Royal Paint"])
+kaam = st.selectbox("Kaam ka prakar chunein:", ["Putty", "Primer", "Normal Paint", "Royal Paint"," aluminum khidki","aluminum door","setting work"])
 area = st.number_input("Total Area (sq ft):", min_value=0.0, step=1.0, format="%g")
 rate = st.number_input("Ek sq ft ka rate (Rs):", min_value=0.0, step=1.0, format="%g")
 
